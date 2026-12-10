@@ -1,12 +1,5 @@
 [
   {
-    "run_at": "2026-11-08T18:38:27.918338+00:00",
-    "raw_jobs": 310,
-    "pm_location_matches": 37,
-    "hard_filtered": 0,
-    "scored": 0
-  },
-  {
     "run_at": "2026-11-09T23:15:54.235721+00:00",
     "raw_jobs": 304,
     "pm_location_matches": 33,
@@ -206,6 +199,13 @@
     "run_at": "2026-12-09T00:31:05.893808+00:00",
     "raw_jobs": 284,
     "pm_location_matches": 28,
+    "hard_filtered": 0,
+    "scored": 0
+  },
+  {
+    "run_at": "2026-12-10T04:52:05.337373+00:00",
+    "raw_jobs": 280,
+    "pm_location_matches": 26,
     "hard_filtered": 0,
     "scored": 0
   }
